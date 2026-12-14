@@ -1,7 +1,5 @@
 # Inlämmnings uppgift 2 bokhandel
 
-Victor Khatibi YH25
-
 Detta är min inlämning för uppgift 2. Den bygger vidare på databasen från uppgift 1 (Bocker, Kunder, Bestallningar och Orderrader).  
 Ny tabell är kund_logg, där en trigger sparar KundID när en ny kund läggs till.
 
