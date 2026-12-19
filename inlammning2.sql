@@ -117,9 +117,11 @@ ROLLBACK;  -- rollback = ångra allt sen start transaction, olle finns kvar
 -- moment 4: join och group by
 SELECT * FROM Kunder  -- visa alla kolumner, börja med tabellen Kunder
 INNER JOIN bestallningar ON Kunder.KundID = bestallningar.KundID;  -- inner join = koppla ihop med bestallningar, on = kopplas när kundid är samma, bara kunder som har beställt visas (olle syns inte)
+-- visar bara kunder med bestälnningar
 
 SELECT * FROM Kunder  -- visa alla kolumner, börja med tabellen Kunder
 LEFT JOIN bestallningar ON Kunder.KundID = bestallningar.KundID;  -- left join = alla kunder visas, även olle som inte har beställt, hans beställningskolumner blir NULL (tomt)
+-- visar alla kunder med beställningar + dom kundr som inte har beställningar (visar null)
 
 SELECT KundID, COUNT(*)  -- visa kundid och count(*) = antal rader
 FROM bestallningar  -- från tabellen bestallningar
